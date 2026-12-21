@@ -1,0 +1,7 @@
+{
+  "name": "Skill Swap",
+  "description": "A peer-to-peer student skill-sharing & learning platform with 6 visual theme aesthetics (Cyber Lapis, Tokyo Cyberpunk, Emerald Matrix, Royal Amethyst, Kyoto Amber, Arctic Frost), 12 language tracks, 1-on-1 weekly live sessions with live chat & doubt resolution, episode quizzes & final certification exams with downloadable E-Certificates, starter roadmaps, and community feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
